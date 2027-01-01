@@ -1,6 +1,6 @@
 module github.com/dmwm/dbs2go
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/dmwm/cmsauth v0.0.0-20230224144745-c57dbeca74a3
@@ -39,7 +39,7 @@ require (
 	github.com/vmihailenco/tagparser/v2 v2.0.0 // indirect
 	github.com/yusufpapurcu/wmi v1.2.2 // indirect
 	golang.org/x/crypto v0.5.0 // indirect
-	golang.org/x/sync v0.1.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.4.0 // indirect
-	golang.org/x/text v0.6.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
